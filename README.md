@@ -27,18 +27,18 @@ Input:
 10 20 30 40 50
 ```
 
-### Sample 2: Negative Numbers and Zero
-Input:
-```text
-4
--10 -5 0 15
-```
-
-### Sample 3: Zero and Positive Numbers
+### Sample 2: Zero and Positive Numbers
 Input:
 ```text
 6
 0 2 4 6 8 10
+```
+
+### Sample 3: Negative Numbers and Zero
+Input:
+```text
+4
+-10 -5 0 15
 ```
 
 ## Sample Outputs
